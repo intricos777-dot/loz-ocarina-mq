@@ -3,7 +3,7 @@
 import unittest
 from pathlib import Path
 
-REPO = Path("/home/sin/Projects/loz-ocarina-mq")
+REPO = Path("/home/livings/Projects/loz-ocarina-mq")
 
 
 class TestOoTMQEngineBridge(unittest.TestCase):
