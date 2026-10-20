@@ -1,4 +1,5 @@
 #!/bin/bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 # Self-heal wrapper
 set -uo pipefail
 LOG="logs/self-heal.log"

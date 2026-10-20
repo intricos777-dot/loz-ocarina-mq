@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 /* LOZ OoT Master Quest - Twilight Elysium engine bridge */
 #include "engine_bridge.h"
 #include "../../twilight-elysium/src/renderer/renderer.h"
