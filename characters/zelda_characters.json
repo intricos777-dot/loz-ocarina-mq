@@ -1,0 +1,26 @@
+{
+  "game": "The Legend of Zelda",
+  "engine": "Twilight Elysium",
+  "characters": [
+    {"id": "link", "name": "Link", "type": "player", "height": 1.7, "width": 0.4, "depth": 0.25, "model_type": "NPC_LINK", "era": "OOT", "weapon": "master_sword", "health": 100},
+    {"id": "zelda", "name": "Princess Zelda", "type": "npc", "height": 1.65, "width": 0.4, "depth": 0.25, "model_type": "NPC_ZELDA", "era": "OOT", "weapon": "none", "health": 80},
+    {"id": "ganondorf", "name": "Ganondorf", "type": "boss", "height": 2.1, "width": 0.6, "depth": 0.45, "model_type": "NPC_GANONDORF", "era": "OOT", "weapon": "sword", "health": 2000},
+    {"id": "sheik", "name": "Sheik", "type": "npc", "height": 1.7, "width": 0.4, "depth": 0.25, "model_type": "NPC_SHEIK", "era": "OOT", "weapon": "harp", "health": 100},
+    {"id": "impa", "name": "Impa", "type": "npc", "height": 1.75, "width": 0.45, "depth": 0.3, "model_type": "NPC_IMPA", "era": "OOT", "weapon": "none", "health": 120},
+    {"id": "deku_tree", "name": "Great Deku Tree", "type": "npc", "height": 12.0, "width": 4.0, "depth": 4.0, "model_type": "NPC_DEKU_TREE", "era": "OOT", "weapon": "none", "health": 9999},
+    {"id": "goron_elder", "name": "Goron Elder", "type": "npc", "height": 2.5, "width": 1.2, "depth": 1.2, "model_type": "NPC_GORON_ELDER", "era": "OOT", "weapon": "none", "health": 200},
+    {"id": "zora_princess", "name": "Princess Ruto", "type": "npc", "height": 1.8, "width": 0.4, "depth": 0.25, "model_type": "NPC_ZORA_PRINCESS", "era": "OOT", "weapon": "none", "health": 80},
+    {"id": "navi", "name": "Navi", "type": "npc", "height": 0.2, "width": 0.2, "depth": 0.2, "model_type": "NPC_NAVI", "era": "OOT", "weapon": "none", "health": 10},
+    {"id": "skull_kid", "name": "Skull Kid", "type": "npc", "height": 1.2, "width": 0.4, "depth": 0.3, "model_type": "NPC_SKULL_KID", "era": "MM", "weapon": "ocarina", "health": 100},
+    {"id": "tatl", "name": "Tatl", "type": "npc", "height": 0.2, "width": 0.2, "depth": 0.2, "model_type": "NPC_TATL", "era": "MM", "weapon": "none", "health": 10},
+    {"id": "redead", "name": "ReDead", "type": "enemy", "height": 1.8, "width": 0.5, "depth": 0.5, "model_type": "MONSTER_REDEAD", "era": "OOT", "weapon": "none", "health": 60},
+    {"id": "stalchild", "name": "Stalchild", "type": "enemy", "height": 1.2, "width": 0.4, "depth": 0.4, "model_type": "MONSTER_STALCHILD", "era": "OOT", "weapon": "none", "health": 30},
+    {"id": "gibdo", "name": "Gibdo", "type": "enemy", "height": 2.2, "width": 0.8, "depth": 0.8, "model_type": "MONSTER_GIBDO", "era": "OOT", "weapon": "none", "health": 80},
+    {"id": "moblin", "name": "Moblin", "type": "enemy", "height": 2.0, "width": 0.7, "depth": 0.7, "model_type": "MONSTER_MOBILIN", "era": "OOT", "weapon": "spear", "health": 50},
+    {"id": "bokoblin", "name": "Bokoblin", "type": "enemy", "height": 1.6, "width": 0.5, "depth": 0.5, "model_type": "MONSTER_BOKOBLIN", "era": "OOT", "weapon": "club", "health": 40},
+    {"id": "darknut", "name": "Darknut", "type": "enemy", "height": 2.5, "width": 0.8, "depth": 0.8, "model_type": "MONSTER_DARKNUT", "era": "OOT", "weapon": "sword", "health": 200},
+    {"id": "iron_knuckle", "name": "Iron Knuckle", "type": "enemy", "height": 3.0, "width": 1.0, "depth": 1.0, "model_type": "MONSTER_IRON_KNUCKLE", "era": "OOT", "weapon": "axe", "health": 300},
+    {"id": "twinrova", "name": "Twinrova", "type": "boss", "height": 4.0, "width": 1.5, "depth": 1.5, "model_type": "MONSTER_TWINROVA", "era": "OOT", "weapon": "magic", "health": 1000},
+    {"id": "majora", "name": "Majora", "type": "boss", "height": 3.0, "width": 1.0, "depth": 1.0, "model_type": "NPC_SKULL_KID", "era": "MM", "weapon": "mask", "health": 5000}
+  ]
+}

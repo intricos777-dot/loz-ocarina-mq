@@ -1,0 +1,20 @@
+{
+  "game": "Legend of Zelda: Ocarina of Time",
+  "npcs": [
+    { "id": "link", "name": "Link", "role": "protagonist", "faction": "hyrule", "voice": "silent", "health": 100, "weapons": ["master_sword", "hylian_shield", "bow", "bomb", "hookshot"] },
+    { "id": "zelda", "name": "Princess Zelda", "role": "ally", "faction": "hyrule", "voice": "regal", "health": 80, "weapons": ["magic"] },
+    { "id": "sheik", "name": "Sheik", "role": "ally", "faction": "hyrule", "voice": "mysterious", "health": 100, "weapons": ["needle"] },
+    { "id": "ganondorf", "name": "Ganondorf", "role": "villain", "faction": "gerudo", "voice": "deep", "health": 500, "weapons": ["sword", "magic"] },
+    { "id": "saria", "name": "Saria", "role": "ally", "faction": "kokiri", "voice": "gentle", "health": 60, "weapons": ["fairy_ocarina"] },
+    { "id": "mido", "name": "Mido", "role": "npc", "faction": "kokiri", "voice": "bratty", "health": 50, "weapons": [] },
+    { "id": "deku_tree", "name": "Great Deku Tree", "role": "guide", "faction": "kokiri", "voice": "ancient", "health": 999, "weapons": [] },
+    { "id": "malon", "name": "Malon", "role": "npc", "faction": "hyrule", "voice": "sweet", "health": 60, "weapons": [] },
+    { "id": "talos", "name": "Talos", "role": "npc", "faction": "hyrule", "voice": "stoic", "health": 70, "weapons": [] },
+    { "id": "ruto", "name": "Princess Ruto", "role": "ally", "faction": "zora", "voice": "stubborn", "health": 80, "weapons": [] },
+    { "id": "darunia", "name": "Darunia", "role": "ally", "faction": "goron", "voice": "boisterous", "health": 150, "weapons": ["hammer"] },
+    { "id": "king_zora", "name": "King Zora", "role": "npc", "faction": "zora", "voice": "regal", "health": 100, "weapons": [] },
+    { "id": "nabooru", "name": "Nabooru", "role": "ally", "faction": "gerudo", "voice": "proud", "health": 120, "weapons": ["sword"] },
+    { "id": "twinrova", "name": "Twinrova", "role": "villain", "faction": "gerudo", "voice": "cackling", "health": 300, "weapons": ["magic", "fire", "ice"] },
+    { "id": "impa", "name": "Impa", "role": "ally", "faction": "sheikah", "voice": "wise", "health": 150, "weapons": ["needle"] }
+  ]
+}

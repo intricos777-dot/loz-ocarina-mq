@@ -1,0 +1,26 @@
+{
+  "type": "victory",
+  "title": "VICTORY",
+  "subtitle": "You have completed THE LEGEND OF ZELDA",
+  "background_color": [
+    0,
+    20,
+    0
+  ],
+  "accent_color": [
+    0,
+    255,
+    100
+  ],
+  "message": "The world has been saved. Thank you for playing.",
+  "credits": [
+    "Twilight Elysium Engine",
+    "THE LEGEND OF ZELDA Development Team",
+    "AI NPC System: 13,500 reactive characters",
+    "World Generation: Procedural + Hand-crafted",
+    "Special Thanks: You, the player"
+  ],
+  "music": "victory_theme",
+  "animation": "fade_in",
+  "duration_ms": 5000
+}
