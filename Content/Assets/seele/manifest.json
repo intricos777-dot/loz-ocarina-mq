@@ -1,0 +1,13 @@
+{
+  "game": "loz-ocarina-mq",
+  "assets": {
+    "characters": "/home/sin/Projects/loz-ocarina-mq/characters",
+    "worlds": "/home/sin/Projects/loz-ocarina-mq/worlds",
+    "npcs": "/home/sin/Projects/loz-ocarina-mq/npcs",
+    "quests": "/home/sin/Projects/loz-ocarina-mq/quests",
+    "screens": "/home/sin/Projects/loz-ocarina-mq/screens"
+  },
+  "models": [],
+  "textures": [],
+  "levels": []
+}
