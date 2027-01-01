@@ -5,7 +5,7 @@
 """Smoke tests for LOZ OoT Master Quest build."""
 from pathlib import Path
 
-ROOT = Path('/home/livings/Projects/loz-ocarina-mq')
+ROOT = Path('/home/sin/Projects/loz-ocarina-mq')
 BIN = ROOT / 'build' / 'oot-mq'
 
 def test_oot_mq_binary_exists():
